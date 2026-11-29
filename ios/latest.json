@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "build": "97",
-  "notes": "On the iPhone Duo, every Jaru screen and the chat float as rounded islands with corners that follow the screen. The open Duo keeps the fold in the gap between the two columns.",
-  "uploadedAt": "2026-11-29T11:22:37.129Z"
+  "build": "99",
+  "notes": "fix(mobile): hide the real status bar under the preview on iOS 27 (T24581)",
+  "uploadedAt": "2026-11-29T19:59:57.627Z"
 }
